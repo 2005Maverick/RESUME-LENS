@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from docx_helpers import bullets, callout, equation, figure, para, table
+from report_part1 import REPO_URL
 
 
 def chapter5(doc, num):
@@ -47,6 +48,21 @@ def chapter5(doc, num):
               "bootstrap seed), *report/fig_diagrams.py*, *fig_charts.py* and *fig_equations.py* (figures), "
               "and *report/capture_app.py* (screenshots). The labelling files of every round (items, both "
               "annotators' labels, adjudication and merged gold) are kept in *eval/*.")
+    num.h2(doc, "Source code repository")
+    para(doc, f"The complete project — code, data, labels, tests and the scripts that build this report — is "
+              f"public at **{REPO_URL}** (branch *main*). Table 9 maps the repository layout to the chapters of "
+              f"this report.")
+    table(doc, "Repository layout.", ["Path", "Contents", "Chapter"],
+          [["resumelens/", "Core NLP package (pre-processing, line classifier, skill NER, semantic, matcher)", "4"],
+           ["app.py, ui/, cli.py", "Streamlit application, HTML components, command-line tool", "5"],
+           ["data/skills.json", "Skill taxonomy: 46 skills, 76 aliases, 17 implication rules", "4.3"],
+           ["samples/", "5 job descriptions and 40 resumes (round 1, holdout = round 2, test = round 3)", "6.1"],
+           ["eval/", "Guideline, items, both annotators' labels, adjudication, gold, results per round", "6–7"],
+           ["evaluate.py", "Metrics, ablations, bootstrap CIs, leave-one-job-out tuning", "6–7"],
+           ["tests/", "37 automated tests", "5.3"],
+           ["report/", "Scripts that regenerate every figure, equation and this document", "—"],
+           ["docs/VIVA.md", "Prepared answers to likely examination questions", "—"]],
+          [3.8, 10.2, 1.6], align=["left", "left", "center"])
 
 
 def chapter6(doc, num):
@@ -114,14 +130,14 @@ def chapter7(doc, num):
     num.h2(doc, "The first model failed its test")
     para(doc, "v1 combined skills and TF-IDF additively with a stronger gate (g = 0.5) and treated unstated "
               "experience as a fresher. On its development data it looked excellent. On round 2 it scored "
-              "**NDCG@5 = 0.660, below the TF-IDF baseline's 0.685** (Table 11).")
+              "**NDCG@5 = 0.660, below the TF-IDF baseline's 0.685** (Table 12).")
     table(doc, "v1 on its test set (round 2, 60 pairs).", ["System", "NDCG@5", "P@1", "Spearman"],
           [["TF-IDF only (baseline)", "0.685", "0.50", "0.453"], ["Skills only", "0.757", "0.75", "0.593"],
            ["Semantic only", "0.817", "0.75", "0.616"], ["Full, no experience gate", "0.784", "0.75", "0.624"],
            ["**v1 full model**", "**0.660**", "**0.75**", "**0.554**"]],
           [6.4, 3.0, 3.0, 3.0], bold_rows=(4,))
     num.h2(doc, "Error analysis: from v1 to v2")
-    para(doc, "Inspecting the misranked candidates gave three root causes (Table 12). The decisive one is "
+    para(doc, "Inspecting the misranked candidates gave three root causes (Table 13). The decisive one is "
               "instructive: in round 1 the experience gate had *appeared* to defeat keyword stuffing, but only "
               "because round 1's stuffer happened to be a fresher. Round 2's stuffer pasted “2+ years of "
               "professional experience” into the skills list and ranked first. The fix therefore had to "
@@ -137,7 +153,7 @@ def chapter7(doc, num):
             "Number words; one-hop implication graph"]],
           [4.4, 5.4, 5.8], align=["left", "left", "left"])
     num.h2(doc, "Development results (v2)")
-    para(doc, "On rounds 1 and 2 together (120 pairs, 4 jobs), v2 is best on every metric (Table 13). TF-IDF "
+    para(doc, "On rounds 1 and 2 together (120 pairs, 4 jobs), v2 is best on every metric (Table 14). TF-IDF "
               "puts a keyword-stuffed resume first for three of the four jobs; v2 puts a gold-3 candidate "
               "first for all four. These numbers are optimistic because this data guided the error analysis.")
     table(doc, "Development results (rounds 1+2, 120 pairs).", ["System", "NDCG@5", "P@1", "Spearman"],
@@ -147,7 +163,7 @@ def chapter7(doc, num):
            ["**Full model (v2)**", "**0.935**", "**1.00**", "**0.760**"]],
           [6.4, 3.0, 3.0, 3.0], bold_rows=(5,))
     num.h2(doc, "Final test results")
-    para(doc, "Table 14 and Figure 16 give the results of the single run on round 3. v2 has the best Spearman "
+    para(doc, "Table 15 and Figure 16 give the results of the single run on round 3. v2 has the best Spearman "
               "correlation (0.761 vs 0.677 for TF-IDF) and the best NDCG@5 (0.910), but TF-IDF is close "
               "(0.904) and the two tie on P@1 (0.80).")
     table(doc, "Final test results (round 3, 70 pairs, run once).", ["System", "NDCG@5", "P@1", "Spearman"],
@@ -308,7 +324,8 @@ def appendices(doc, num):
     ])
     num.h1(doc, "Appendix B — Running the Project", numbered=False)
     table(doc, "Commands.", ["Purpose", "Command"],
-          [["Install", "pip install -r requirements.txt"], ["Web application", "streamlit run app.py"],
+          [["Get the code", "git clone https://github.com/2005Maverick/RESUME-LENS.git"],
+           ["Install", "pip install -r requirements.txt"], ["Web application", "streamlit run app.py"],
            ["Command line", "python cli.py samples/jobs/ml_engineer.txt samples/resumes"],
            ["Development evaluation", "python evaluate.py --tune"], ["Final test", "python evaluate.py --split test"],
            ["Tests", "python -m pytest -q"],
