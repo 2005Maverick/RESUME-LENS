@@ -66,8 +66,6 @@ def cover(doc):
                               "Evidence-Weighted Skill Extraction and",
                               "Sentence-Embedding Alignment"]):
         para(doc, line, align="center", size=14.5, italic=True, indent=False, after=18 if i == 2 else 0)
-    para(doc, "A project report submitted in partial fulfilment of the requirements for the award of the "
-              "degree of", align="center", size=10.5, color=MUTED, indent=False, after=0)
     para(doc, "Bachelor of Technology in Computer Science and Engineering", align="center", size=11.5,
          bold=True, indent=False, after=24)
     para(doc, "SUBMITTED BY", align="center", size=9.5, bold=True, color=MUTED, indent=False, after=4)
