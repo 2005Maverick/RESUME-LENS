@@ -1,0 +1,84 @@
+{
+  "split": "dev",
+  "ablation": {
+    "TF-IDF only (baseline)": {
+      "NDCG@5": 0.7019729661166655,
+      "P@1": 0.25,
+      "Spearman": 0.5526288667683225
+    },
+    "Skills only": {
+      "NDCG@5": 0.838170881244839,
+      "P@1": 0.5,
+      "Spearman": 0.7211660707491747
+    },
+    "Semantic only": {
+      "NDCG@5": 0.8160852864835872,
+      "P@1": 0.5,
+      "Spearman": 0.7249374611015974
+    },
+    "Skills + TF-IDF (v1)": {
+      "NDCG@5": 0.7389711241086765,
+      "P@1": 0.25,
+      "Spearman": 0.7123769009890212
+    },
+    "Full, no exp. gate": {
+      "NDCG@5": 0.8034216651758888,
+      "P@1": 0.25,
+      "Spearman": 0.7431952220973247
+    },
+    "Full model (ours)": {
+      "NDCG@5": 0.9349814304401773,
+      "P@1": 1.0,
+      "Spearman": 0.7595076717822185
+    }
+  },
+  "bootstrap_vs_tfidf": {
+    "ci95": [
+      0.01608987317602454,
+      0.4331036863809466
+    ],
+    "p_better": 0.987
+  },
+  "tuning": {
+    "cv_folds": [
+      {
+        "held_out": "data_analyst",
+        "weights": {
+          "skill": 0.45,
+          "semantic": 0.55
+        },
+        "gate": 0.25,
+        "held_out_NDCG@5": 0.962
+      },
+      {
+        "held_out": "fullstack_developer",
+        "weights": {
+          "skill": 0.45,
+          "semantic": 0.55
+        },
+        "gate": 0.25,
+        "held_out_NDCG@5": 1.0
+      },
+      {
+        "held_out": "ml_engineer",
+        "weights": {
+          "skill": 0.3,
+          "semantic": 0.7
+        },
+        "gate": 0.5,
+        "held_out_NDCG@5": 0.829
+      },
+      {
+        "held_out": "backend_python",
+        "weights": {
+          "skill": 0.45,
+          "text": 0.5,
+          "semantic": 0.05
+        },
+        "gate": 0.75,
+        "held_out_NDCG@5": 0.485
+      }
+    ],
+    "cv_mean_NDCG@5": 0.819
+  }
+}

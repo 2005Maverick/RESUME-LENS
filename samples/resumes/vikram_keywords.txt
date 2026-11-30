@@ -1,0 +1,9 @@
+VIKRAM RAO - Fresher
+
+Objective: Machine Learning Engineer (NLP) role building search and chatbot features.
+
+Skills: Python, SQL, machine learning, scikit-learn, pandas, NLP, text classification, NER, embeddings, PyTorch, TensorFlow, Git, Linux, transformers, BERT, Docker, AWS, FastAPI
+
+Certificates: Online ML course (2 weeks), Python for everybody.
+
+No projects or internships yet.

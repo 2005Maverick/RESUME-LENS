@@ -1,0 +1,14 @@
+Bhavesh Rathod
+Ahmedabad, Gujarat | bhavesh.rathod@example.in
+
+Skills
+Linux, Bash, Python, Go, Docker, Kubernetes, Helm, AWS, GCP, Azure, Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI, ArgoCD, Prometheus, Grafana, ELK, Nginx, CI/CD, SRE, DevSecOps, Microservices
+
+Education
+B.Tech Computer Engineering, 2024 (final year)
+Gujarat Technological University
+
+Projects
+College project - Online Library Management System: web app in PHP and MySQL for the department library. Team of four, hosted on a lab server provided by the college. Presented at the department project fair.
+
+Interests: cricket, chess

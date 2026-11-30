@@ -1,0 +1,12 @@
+Divya Pillai
+Thiruvananthapuram | Fresher
+
+Final-year B.Tech (Computer Science), 2024, CET Trivandrum. CGPA 8.4.
+
+Academic projects:
+1. Library Management System - Python and MySQL with queries, joins and a simple Tkinter interface.
+2. Student marks analysis - Python, pandas and matplotlib on a college dataset.
+3. Hospital database design - SQL schema, normalisation, stored queries.
+
+Languages: Python, SQL, C
+Certifications: NPTEL Python for Data Science

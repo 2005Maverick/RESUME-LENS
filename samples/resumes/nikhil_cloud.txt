@@ -1,0 +1,9 @@
+Nikhil Reddy
+Hyderabad | since 2020
+
+Backend / cloud engineer. I build services in Go and run them on Kubernetes (EKS). Day to day: gRPC and REST services, Terraform, Helm charts, Prometheus and Grafana, GitHub Actions pipelines.
+
+Work: Platform Engineer, Charminar Cloud (2022 - now); Software Engineer, Deccan Logistics (2020 - 2022).
+Reduced deployment time from 40 to 6 minutes and moved 25 services to containers. Comfortable with PostgreSQL, Redis, Linux, AWS and Docker.
+
+B.Tech ECE, JNTU Hyderabad, 2020

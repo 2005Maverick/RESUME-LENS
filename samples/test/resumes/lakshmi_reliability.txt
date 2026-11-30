@@ -1,0 +1,9 @@
+Lakshmi Venkatesh, Chennai
+
+I have spent the last four years keeping a large online ticketing platform available. My team owns the systems that serve bookings during peak sale days, and I am usually the person who gets paged when something slows down.
+
+Most of my work is making failures boring. I define service level objectives with product teams, track how much error budget we have left, and decide with them when to slow releases. When an incident happens I lead the response, write the blameless review and follow up until the fixes are shipped. I have reduced paging noise by about half by deleting alerts nobody acted on.
+
+I also write the automation that replaces manual runbooks, mainly in Python and Go, and I run capacity tests before big events. Our services run in containers on a managed orchestrator in the cloud, and I have worked closely with developers on safer rollouts using canary releases.
+
+Education: B.Tech Electronics, Anna University.

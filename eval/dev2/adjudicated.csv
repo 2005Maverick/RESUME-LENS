@@ -1,0 +1,4 @@
+item_id,grade,reason
+10,1,"Chose A. Main requirement Python+Django has no work evidence (paid job is Java; Python only in a hobby ML project); Docker/Linux/Git listed only; REST+Postgres tuning evidenced = partial with clear gaps"
+46,0,"Chose B. QA automation is a different field; none of the core ML/NLP/PyTorch requirements; only generic Python/SQL/Git/Linux overlap"
+53,1,"Chose A. Adjacent data/research background with evidenced Python+pandas and some evaluation statistics; clear gaps in SQL, Excel, Power BI/Tableau and business communication"

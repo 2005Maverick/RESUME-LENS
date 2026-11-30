@@ -1,0 +1,15 @@
+Meera Iyer - Data Engineer
+Pune, Maharashtra | meera.iyer@examplemail.in
+
+About
+Data engineer with 4 years of experience building batch pipelines for a large e-commerce logistics company, Sahyadri Freight.
+
+Work
+2021 - present: Data Engineer, Sahyadri Freight
+ * Designed Apache Airflow DAGs orchestrating 120+ daily jobs
+ * Wrote PySpark transformations over 2 TB of shipment events stored on S3
+ * Modelled warehouse tables in Redshift; wrote complex SQL with window functions
+ * Added data quality checks and alerting that reduced pipeline failures by a third
+
+Technologies: Spark, Airflow, SQL, Python, Redshift, AWS (S3, Glue), Docker, Git
+Education: M.Sc. Statistics, Savitribai Phule Pune University

@@ -1,0 +1,14 @@
+Neha Kulkarni
+Pune | neha.kulkarni@examplemail.in
+
+Business Data Analyst, 3 years of experience
+
+Experience:
+Analyst, Sahyadri Retail Pvt Ltd (2021 - present)
+- Built weekly sales and stock dashboards in Power BI for 40 stores.
+- Wrote MySQL queries on 12M-row transaction tables; cut report time from 2 hours to 10 minutes.
+- Ran A/B tests on discount offers and reported significance to category managers.
+- Cleaned messy supplier files with pandas.
+
+Skills: MS Excel, MySQL, Power BI, Python (pandas), statistics
+Education: B.Com, Savitribai Phule Pune University, 2020

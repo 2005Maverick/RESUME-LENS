@@ -1,0 +1,16 @@
+Sanjana Reddy
+Fresher | Vijayawada | sanjana.reddy@example.in
+
+Education: B.Tech Electronics and Communication, 2025, 8.4 CGPA
+
+Certifications
+- AWS Certified Cloud Practitioner
+- AWS Certified Solutions Architect - Associate
+- HashiCorp Terraform Associate
+
+Home lab
+Run a three-node Raspberry Pi cluster at home with k3s, a self-hosted Gitea with Drone CI, Pi-hole and a Grafana dashboard fed by Prometheus. Everything is deployed with Ansible and Docker Compose; I practise breaking and fixing it on weekends.
+
+Internship: 2 months at a local ISP, helped with Linux server monitoring.
+
+Skills: Linux, Python, Bash, Docker, AWS basics

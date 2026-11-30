@@ -1,0 +1,8 @@
+DEV MALHOTRA - DevOps Engineer
+
+3 years of experience running cloud infrastructure.
+
+Skills: Docker, Kubernetes, AWS, Terraform, Linux, Bash, Git, Jenkins, Python scripting
+
+Experience:
+- DevOps Engineer, CloudNine: Kubernetes clusters for 40 microservices, CI/CD with Jenkins, AWS cost cuts of 30%.

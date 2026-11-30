@@ -1,0 +1,16 @@
+Machine Learning Engineer (NLP) - Fresher / Junior
+
+We are building search and chatbot features for an Indian e-commerce platform.
+
+Requirements:
+- Strong Python and SQL
+- Hands-on machine learning with scikit-learn and pandas
+- Natural language processing: text classification, NER, embeddings
+- Experience with PyTorch or TensorFlow
+- Git and Linux
+- 1+ years of experience (internships count)
+
+Nice to have:
+- Hugging Face transformers / BERT fine-tuning
+- Docker, AWS
+- FastAPI for serving models

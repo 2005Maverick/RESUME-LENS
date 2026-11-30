@@ -1,0 +1,11 @@
+Harsh Bhatt
+Ahmedabad | Android Developer, 3 years
+
+Experience:
+- Android Developer, Sabarmati Apps (2021 - present): built a grocery delivery app in Kotlin with Jetpack Compose, Room and Retrofit; 500k installs.
+- Integrated REST APIs, Firebase and push notifications; set up Bitrise CI and Play Store release pipeline.
+- Worked with backend team on JSON API design; wrote a few Node.js endpoints for internal tools.
+- Earlier: Java Android intern at Gir Infotech (2020).
+
+Skills: Kotlin, Java, Android SDK, MVVM, REST, Firebase, Git, SQLite, some JavaScript
+B.E. Computer Engineering, GTU, 2020

@@ -1,0 +1,6 @@
+# Extra packages needed only to rebuild the project report and its figures.
+matplotlib>=3.7
+python-docx>=1.1
+pymupdf>=1.23
+playwright>=1.40      # app screenshots: also run `playwright install chromium`
+pywin32>=306; sys_platform == "win32"   # Word field update + PDF export

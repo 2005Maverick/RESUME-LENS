@@ -1,0 +1,11 @@
+KAVYA IYER - Full Stack Developer
+
+3 years of experience building web applications.
+
+Skills: JavaScript, TypeScript, React, Node.js, Express.js, MongoDB, PostgreSQL, HTML5, CSS3, Tailwind, Git, GitHub Actions, Docker, AWS (EC2, S3)
+
+Experience:
+- Software Engineer, ShopKart (2 years): React storefront, Node.js REST APIs, CI/CD with GitHub Actions.
+- Junior Developer, WebWorks (1 year): HTML, CSS and JavaScript landing pages.
+
+Strong communication and team lead for a 4-person squad.

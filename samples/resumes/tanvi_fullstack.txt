@@ -1,0 +1,14 @@
+Tanvi Deshmukh
+Mumbai | 1 year experience
+
+Experience:
+Software Developer, Konkan Cart Technologies (July 2023 - present)
+- Built a seller portal in React and TypeScript with a Node.js / Express backend.
+- Designed REST APIs over MongoDB and PostgreSQL; wrote Jest tests.
+- Set up GitHub Actions CI/CD and deployed containers to AWS.
+
+Projects:
+- Event booking app (React, Node, MongoDB), used by 600 students.
+
+Skills: JavaScript, TypeScript, HTML, CSS, React, Node.js, MongoDB, SQL, Docker, Git
+B.E. Information Technology, Mumbai University, 2023

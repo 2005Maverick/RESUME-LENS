@@ -1,0 +1,17 @@
+Zoya Siddiqui | Hyderabad | zoya.s@example.in
+
+OBJECTIVE
+To build and ship machine learning systems that work in production, not just in notebooks.
+
+EXPERIENCE (3 years)
+Machine Learning Engineer, Quantaverse AI, Hyderabad, 2022 - present
+- Trained recommendation and churn models with scikit-learn, PyTorch and pandas on Postgres data.
+- Served models through FastAPI services packaged in Docker and deployed on Kubernetes with Helm and Argo CD.
+- Set up GitHub Actions to test, build and roll out new model versions; monitored drift with Prometheus and Grafana.
+- Worked on AWS (EKS, S3, ECR).
+
+SKILLS
+Python, SQL, PyTorch, scikit-learn, Docker, Kubernetes, AWS, FastAPI, Git, Linux
+
+EDUCATION
+M.Tech Data Science, IIIT Hyderabad

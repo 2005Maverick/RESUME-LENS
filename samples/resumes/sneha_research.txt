@@ -1,0 +1,7 @@
+SNEHA PILLAI - M.Tech (AI), research assistant
+
+2 years of research in language technology for Indian languages.
+
+Built sequence-labelling models for Tamil and Malayalam named entity recognition in Python and PyTorch; fine-tuned multilingual BERT models; wrote evaluation scripts with NumPy. Published one paper at an ACL workshop on low-resource text classification.
+
+Tools: Python, PyTorch, Git, Linux, LaTeX

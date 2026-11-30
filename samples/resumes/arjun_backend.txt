@@ -1,0 +1,11 @@
+ARJUN NAIR - Backend Developer
+
+2 years of experience in Java and Python backend services.
+
+Skills: Java, Spring Boot, Python, Django, SQL, REST APIs, Git, Linux, Docker
+
+Experience:
+- Backend Developer, PayFast: RESTful payment APIs in Java, PostgreSQL tuning.
+
+Projects:
+- Built a small spam classifier in Python with scikit-learn as a hobby project.

@@ -1,0 +1,77 @@
+﻿# Items to label
+
+Each item: one job ad file and one resume file (paths relative to D:\dev\personal\resumelens-nlp).
+Write your grades to the CSV file named in your instructions, header `item_id,grade`, one row per item.
+
+| item_id | job | resume |
+|---|---|---|
+| 1 | samples/jobs/data_analyst.txt | samples/test/resumes/zoya_mlengineer.txt |
+| 2 | samples/jobs/fullstack_developer.txt | samples/test/resumes/manoj_engineer.txt |
+| 3 | samples/jobs/fullstack_developer.txt | samples/test/resumes/priya_devops.txt |
+| 4 | samples/jobs/data_analyst.txt | samples/test/resumes/sanjana_cloud.txt |
+| 5 | samples/test/jobs/devops_engineer.txt | samples/resumes/rahul_analytics.txt |
+| 6 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/manoj_engineer.txt |
+| 7 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/gopal_sysadmin.txt |
+| 8 | samples/test/jobs/devops_engineer.txt | samples/resumes/divya_fresher.txt |
+| 9 | samples/jobs/ml_engineer.txt | samples/test/resumes/bhavesh_devops.txt |
+| 10 | samples/jobs/data_analyst.txt | samples/test/resumes/rekha_analytics.txt |
+| 11 | samples/jobs/ml_engineer.txt | samples/test/resumes/ganesh_civil.txt |
+| 12 | samples/jobs/fullstack_developer.txt | samples/test/resumes/ganesh_civil.txt |
+| 13 | samples/jobs/fullstack_developer.txt | samples/test/resumes/bhavesh_devops.txt |
+| 14 | samples/jobs/fullstack_developer.txt | samples/test/resumes/rekha_analytics.txt |
+| 15 | samples/jobs/ml_engineer.txt | samples/test/resumes/lakshmi_reliability.txt |
+| 16 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/rekha_analytics.txt |
+| 17 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/lakshmi_reliability.txt |
+| 18 | samples/test/jobs/devops_engineer.txt | samples/resumes/meera_design.txt |
+| 19 | samples/test/jobs/devops_engineer.txt | samples/resumes/aditya_bootcamp.txt |
+| 20 | samples/jobs/ml_engineer.txt | samples/test/resumes/priya_devops.txt |
+| 21 | samples/test/jobs/devops_engineer.txt | samples/resumes/ishita_nlp.txt |
+| 22 | samples/jobs/fullstack_developer.txt | samples/test/resumes/zoya_mlengineer.txt |
+| 23 | samples/jobs/ml_engineer.txt | samples/test/resumes/zoya_mlengineer.txt |
+| 24 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/ganesh_civil.txt |
+| 25 | samples/jobs/fullstack_developer.txt | samples/test/resumes/gopal_sysadmin.txt |
+| 26 | samples/jobs/data_analyst.txt | samples/test/resumes/tarun_webdev.txt |
+| 27 | samples/test/jobs/devops_engineer.txt | samples/resumes/kavya_fullstack.txt |
+| 28 | samples/test/jobs/devops_engineer.txt | samples/resumes/shalini_recruiter.txt |
+| 29 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/zoya_mlengineer.txt |
+| 30 | samples/jobs/ml_engineer.txt | samples/test/resumes/gopal_sysadmin.txt |
+| 31 | samples/jobs/fullstack_developer.txt | samples/test/resumes/tarun_webdev.txt |
+| 32 | samples/test/jobs/devops_engineer.txt | samples/resumes/farhan_analyst.txt |
+| 33 | samples/test/jobs/devops_engineer.txt | samples/resumes/ananya_ml.txt |
+| 34 | samples/test/jobs/devops_engineer.txt | samples/resumes/dev_devops.txt |
+| 35 | samples/test/jobs/devops_engineer.txt | samples/resumes/arjun_backend.txt |
+| 36 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/lakshmi_reliability.txt |
+| 37 | samples/test/jobs/devops_engineer.txt | samples/resumes/nikhil_cloud.txt |
+| 38 | samples/jobs/data_analyst.txt | samples/test/resumes/ganesh_civil.txt |
+| 39 | samples/jobs/ml_engineer.txt | samples/test/resumes/tarun_webdev.txt |
+| 40 | samples/test/jobs/devops_engineer.txt | samples/resumes/harsh_android.txt |
+| 41 | samples/jobs/data_analyst.txt | samples/test/resumes/gopal_sysadmin.txt |
+| 42 | samples/jobs/data_analyst.txt | samples/test/resumes/lakshmi_reliability.txt |
+| 43 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/ganesh_civil.txt |
+| 44 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/manoj_engineer.txt |
+| 45 | samples/test/jobs/devops_engineer.txt | samples/resumes/vikram_keywords.txt |
+| 46 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/priya_devops.txt |
+| 47 | samples/jobs/data_analyst.txt | samples/test/resumes/manoj_engineer.txt |
+| 48 | samples/jobs/data_analyst.txt | samples/test/resumes/bhavesh_devops.txt |
+| 49 | samples/jobs/ml_engineer.txt | samples/test/resumes/rekha_analytics.txt |
+| 50 | samples/test/jobs/devops_engineer.txt | samples/resumes/sneha_research.txt |
+| 51 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/priya_devops.txt |
+| 52 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/bhavesh_devops.txt |
+| 53 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/zoya_mlengineer.txt |
+| 54 | samples/jobs/data_analyst.txt | samples/test/resumes/priya_devops.txt |
+| 55 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/tarun_webdev.txt |
+| 56 | samples/jobs/ml_engineer.txt | samples/test/resumes/sanjana_cloud.txt |
+| 57 | samples/jobs/ml_engineer.txt | samples/test/resumes/manoj_engineer.txt |
+| 58 | samples/jobs/fullstack_developer.txt | samples/test/resumes/sanjana_cloud.txt |
+| 59 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/tarun_webdev.txt |
+| 60 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/gopal_sysadmin.txt |
+| 61 | samples/test/jobs/devops_engineer.txt | samples/resumes/neha_analyst.txt |
+| 62 | samples/jobs/fullstack_developer.txt | samples/test/resumes/lakshmi_reliability.txt |
+| 63 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/rekha_analytics.txt |
+| 64 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/sanjana_cloud.txt |
+| 65 | samples/test/jobs/devops_engineer.txt | samples/resumes/pooja_marketing.txt |
+| 66 | samples/test/jobs/devops_engineer.txt | samples/resumes/tanvi_fullstack.txt |
+| 67 | samples/test/jobs/devops_engineer.txt | samples/resumes/suresh_mllead.txt |
+| 68 | samples/holdout/jobs/backend_python.txt | samples/test/resumes/bhavesh_devops.txt |
+| 69 | samples/test/jobs/devops_engineer.txt | samples/resumes/rohan_datascience.txt |
+| 70 | samples/test/jobs/devops_engineer.txt | samples/test/resumes/sanjana_cloud.txt |

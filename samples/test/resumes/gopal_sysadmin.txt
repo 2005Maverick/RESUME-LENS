@@ -1,0 +1,15 @@
+Gopal Yadav
+Lucknow | gopal.yadav@example.in
+
+Work history
+Linux System Administrator - Aryavart Data Services, Noida (2018 - present)
+Administer about 120 on-premise RHEL and Ubuntu servers in two data centres.
+Handle user management, LVM storage, NFS, patching, kernel updates and backups using rsync and Bacula.
+Write shell scripts to automate routine checks and cron jobs; some Perl for older tools.
+Configure Apache, Nginx, Postfix and BIND. Monitor with Nagios and Zabbix.
+Manage firewall rules with iptables and troubleshoot network and disk problems at night and on weekends.
+
+Earlier: Hardware and network support engineer, 2015 - 2018.
+
+Certification: RHCSA
+Diploma in Computer Engineering

@@ -1,0 +1,18 @@
+MANOJ KULKARNI
+Pune, Maharashtra
+manoj.kulkarni@example.in
+
+EXPERIENCE
+Cloud / DevOps Engineer, Zenpay Labs, Pune
+2 years (Jul 2022 - Jul 2024)
+
+* Managed GKE clusters for a UPI-based wallet; deployed with Docker images and Helm.
+* Wrote GitHub Actions pipelines for build, test and deploy to GCP.
+* Automated infra with Terraform; wrote Python and Bash scripts for log cleanup and backups.
+* Added Prometheus alerts and Grafana boards for API latency.
+
+SKILLS
+Linux | Docker | Kubernetes (GKE) | GCP | GitHub Actions | Terraform | Python | Prometheus | Grafana
+
+EDUCATION
+B.Tech Information Technology, Pune University, 2022

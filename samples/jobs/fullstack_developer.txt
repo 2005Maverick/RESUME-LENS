@@ -1,0 +1,12 @@
+Full Stack Developer
+
+Responsibilities:
+- Build web apps with React and Node.js
+- Design REST APIs and work with MongoDB and SQL
+- Write clean JavaScript / TypeScript, HTML and CSS
+- Use Git and CI/CD pipelines
+- 2+ years of experience
+
+Preferred:
+- Docker and AWS deployment
+- Good communication skills

@@ -1,0 +1,13 @@
+ANANYA SHARMA - B.Tech CSE, 2025
+
+Summary: ML engineer focused on NLP with 1.5 years of internship experience.
+
+Skills: Python, SQL, scikit-learn, pandas, NumPy, PyTorch, Hugging Face transformers, spaCy, Git, Linux, Docker, FastAPI
+
+Experience:
+- ML Intern, FinServe (1 year): built a BERT-based complaint text classification model (F1 0.91), served it with FastAPI in Docker.
+- Research Intern, IIIT lab (6 months): named entity recognition for Hindi-English code-mixed tweets.
+
+Projects:
+- Semantic product search with sentence embeddings and FAISS.
+- Fake news detection with TF-IDF and logistic regression.

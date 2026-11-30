@@ -1,0 +1,17 @@
+IMRAN SHAIKH
+Mumbai | imran.shaikh@examplemail.in | github.com/imran-shaikh-qa
+
+QA AUTOMATION ENGINEER - since 2020
+
+Skills
+Selenium WebDriver, Python, PyTest, Postman, REST Assured, Jenkins, JIRA, SQL, Git, Linux basics
+
+Experience
+Test Automation Engineer, Bandra Retail Tech (2020 - present)
+- Built a Selenium and PyTest framework with page objects covering 400+ regression cases
+- Automated API tests in Postman and Python requests; reports published from Jenkins
+- Reduced regression time from 3 days to 5 hours
+- Log defects in JIRA and join sprint planning
+
+Education: B.Sc. IT, University of Mumbai, 2019
+ISTQB Foundation Level certified

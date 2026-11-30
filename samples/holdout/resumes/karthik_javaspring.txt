@@ -1,0 +1,16 @@
+Karthik Subramanian
+Chennai | karthik.subramanian@examplemail.in
+
+PROFESSIONAL EXPERIENCE
+Senior Software Engineer, Marina Bank Systems          since 2018
+ - Develop microservices in Java 11 and Spring Boot for core banking modules
+ - Design REST APIs, secure them with Spring Security and OAuth2
+ - Tune Oracle and MySQL queries; use Hibernate for persistence
+ - Messaging with Kafka; deployments through Jenkins to Kubernetes
+ - Mentor four junior developers and run code reviews
+
+TECHNICAL SKILLS
+Java, Spring Boot, Hibernate, Maven, JUnit, Kafka, Oracle, MySQL, Docker, Jenkins, Linux, Git
+
+EDUCATION
+B.E. Electronics and Communication, Anna University, 2017

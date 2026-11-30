@@ -1,0 +1,16 @@
+Backend Developer (Python)
+
+Build and run the APIs behind a fintech lending app used by 2 million people.
+
+Requirements:
+- Python with Django or FastAPI
+- Designing REST APIs
+- PostgreSQL / SQL, including query tuning
+- Docker and Linux
+- Git-based workflow and code reviews
+- 2+ years of professional experience
+
+Nice to have:
+- AWS
+- Kubernetes
+- CI/CD pipelines

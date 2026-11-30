@@ -1,0 +1,230 @@
+{
+  "programming": {
+    "python": [
+      "py",
+      "python3"
+    ],
+    "java": [],
+    "c++": [
+      "cpp"
+    ],
+    "c": [],
+    "javascript": [
+      "js",
+      "es6"
+    ],
+    "typescript": [
+      "ts"
+    ],
+    "golang": [
+      "go lang"
+    ],
+    "sql": [
+      "mysql",
+      "postgresql",
+      "postgres",
+      "sqlite"
+    ]
+  },
+  "ml_ai": {
+    "machine learning": [
+      "ml"
+    ],
+    "deep learning": [
+      "dl"
+    ],
+    "natural language processing": [
+      "nlp",
+      "text classification",
+      "named entity recognition",
+      "sentiment analysis",
+      "language technology",
+      "computational linguistics"
+    ],
+    "computer vision": [
+      "opencv"
+    ],
+    "scikit-learn": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "tensorflow": [
+      "keras"
+    ],
+    "pytorch": [
+      "torch"
+    ],
+    "transformers": [
+      "bert",
+      "hugging face",
+      "huggingface",
+      "llm",
+      "llms",
+      "gpt"
+    ],
+    "pandas": [],
+    "numpy": [],
+    "data analysis": [
+      "data analytics",
+      "eda",
+      "exploratory data analysis"
+    ],
+    "statistics": [
+      "statistical analysis",
+      "hypothesis testing",
+      "t-test",
+      "a/b test",
+      "a/b tests",
+      "a/b testing",
+      "linear regression",
+      "simple regression",
+      "regression analysis"
+    ],
+    "spacy": [],
+    "nltk": []
+  },
+  "web": {
+    "react": [
+      "reactjs",
+      "react.js"
+    ],
+    "node.js": [
+      "nodejs",
+      "express.js"
+    ],
+    "html": [
+      "html5"
+    ],
+    "css": [
+      "css3",
+      "tailwind"
+    ],
+    "django": [],
+    "flask": [],
+    "fastapi": [],
+    "rest api": [
+      "restful",
+      "rest apis",
+      "api development"
+    ]
+  },
+  "cloud_devops": {
+    "aws": [
+      "amazon web services",
+      "ec2",
+      "s3",
+      "lambda"
+    ],
+    "azure": [],
+    "gcp": [
+      "google cloud"
+    ],
+    "docker": [
+      "containers"
+    ],
+    "kubernetes": [
+      "k8s"
+    ],
+    "git": [
+      "github",
+      "gitlab"
+    ],
+    "ci/cd": [
+      "ci cd",
+      "github actions",
+      "jenkins"
+    ],
+    "linux": [
+      "unix",
+      "bash",
+      "shell scripting"
+    ]
+  },
+  "data": {
+    "mongodb": [
+      "mongo"
+    ],
+    "power bi": [
+      "powerbi"
+    ],
+    "tableau": [],
+    "excel": [
+      "ms excel"
+    ],
+    "spark": [
+      "pyspark",
+      "apache spark"
+    ]
+  },
+  "soft": {
+    "communication": [
+      "communication skills"
+    ],
+    "leadership": [
+      "led a team",
+      "team lead"
+    ],
+    "problem solving": [
+      "problem-solving"
+    ]
+  },
+  "_implies": {
+    "pandas": [
+      "python"
+    ],
+    "numpy": [
+      "python"
+    ],
+    "scikit-learn": [
+      "python",
+      "machine learning"
+    ],
+    "pytorch": [
+      "python",
+      "deep learning"
+    ],
+    "tensorflow": [
+      "python",
+      "deep learning"
+    ],
+    "transformers": [
+      "natural language processing",
+      "deep learning"
+    ],
+    "spacy": [
+      "python",
+      "natural language processing"
+    ],
+    "nltk": [
+      "python",
+      "natural language processing"
+    ],
+    "django": [
+      "python"
+    ],
+    "flask": [
+      "python"
+    ],
+    "fastapi": [
+      "python"
+    ],
+    "react": [
+      "javascript"
+    ],
+    "node.js": [
+      "javascript"
+    ],
+    "typescript": [
+      "javascript"
+    ],
+    "kubernetes": [
+      "docker"
+    ],
+    "power bi": [
+      "data analysis"
+    ],
+    "tableau": [
+      "data analysis"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+item_id,grade,reason
+3,1,Took B. Backend dev uses SQL at work (PostgreSQL tuning) and Python and built a small scikit-learn project: some relevant skills next to analytics but no Excel/pandas/dashboards/stats. Partial fit.
+14,0,Took A. Resume copies the ad's wording (capped at 1 by rule) and shows no work: B.A. fresher with no jobs or projects against 1+ years required. None of the requirements is backed by evidence.
+24,0,Took A. DevOps resume shows Git and CI/CD only; none of the core requirements (React/Node/JS/HTML/CSS/REST/DB) appears. Docker/AWS are preferred items and cannot make it relevant on their own. Different field.
+60,0,Took A. Skills list copies the ad (capped at 1 by rule); no projects or internships against 1+ years (internships count); a 2-week course is not hands-on evidence. Almost no requirement is backed.

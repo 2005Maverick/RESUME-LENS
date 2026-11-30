@@ -1,0 +1,15 @@
+Data Analyst - Business Intelligence
+
+You will turn sales and operations data into dashboards and decisions for a retail chain.
+
+Requirements:
+- Advanced SQL and Excel
+- Python with pandas for data cleaning
+- Dashboards in Power BI or Tableau
+- Statistics: hypothesis testing, regression
+- Clear communication with non-technical managers
+- 1+ years of experience
+
+Nice to have:
+- Spark for large datasets
+- Basic machine learning (forecasting)

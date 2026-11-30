@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+.DS_Store
+Thumbs.db
+# generated report documents (build with: python report/build_report.py <out_dir>)
+*.docx
+*.pdf
+~$*

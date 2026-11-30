@@ -1,0 +1,7 @@
+{
+  "items": 70,
+  "exact_agreement": 0.786,
+  "within_one_grade": 1.0,
+  "cohen_kappa_quadratic": 0.862,
+  "adjudicated_items": 15
+}

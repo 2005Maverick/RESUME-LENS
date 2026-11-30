@@ -1,0 +1,14 @@
+Ananya Reddy
+Visakhapatnam | ananya.reddy@examplemail.in
+
+Frontend Developer, 2 years
+
+Currently at Pixelhaat Studio (2022 - present), building customer dashboards and marketing sites for retail clients.
+- Build component-driven interfaces in React with TypeScript and Redux Toolkit
+- Style with Tailwind CSS and SCSS; responsive and accessible layouts
+- Test with Jest and React Testing Library
+- Optimise bundle size and Lighthouse scores, improving load time by 35%
+- Work from Figma designs and collaborate daily with designers
+
+Skills: React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Next.js, Webpack, Git, Figma
+B.Sc. Computer Science, Andhra University

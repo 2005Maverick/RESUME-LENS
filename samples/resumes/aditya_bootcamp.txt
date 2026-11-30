@@ -1,0 +1,10 @@
+Aditya Chauhan
+Jaipur
+
+Mechanical engineer, 5 years in a manufacturing plant (maintenance planning and quality control). Now moving into data work.
+
+Completed a 6-month data science bootcamp (2024) covering Python, pandas, basic SQL and introductory machine learning. 
+Projects from the bootcamp: predicting machine downtime with a decision tree, and a Tableau dashboard of rejection rates.
+At work I already track defects in Excel and present monthly numbers to the plant head.
+
+B.Tech Mechanical Engineering, Malaviya National Institute, 2018

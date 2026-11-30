@@ -1,0 +1,8 @@
+Ishita Menon
+Bengaluru | 18 months post-graduation
+
+I train neural networks that work with Hindi and English text. At Lipi Labs I built a model to sort customer messages into complaint, query and praise, starting from pretrained language models and adapting them on 30,000 labelled chats. I also tagged names of products and cities in messy product titles, and learned word vectors from our own catalogue to improve search suggestions.
+
+Models were written in PyTorch and served behind a small web service in a container. I work on Linux daily and keep everything in Git. Earlier, during my final-year project at NIT Calicut, I compared several approaches for sentiment in regional-language reviews.
+
+B.Tech Computer Science, 2023.

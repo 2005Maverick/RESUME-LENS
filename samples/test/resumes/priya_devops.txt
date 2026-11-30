@@ -1,0 +1,17 @@
+Priya Nambiar
+Bengaluru | priya.nambiar@example.in | +91 98450 00111
+
+Summary
+DevOps engineer with 5 years of experience running production infrastructure for payments and lending products.
+
+Experience
+Senior DevOps Engineer, Finlytic Systems Pvt Ltd (2021 - present)
+- Run 40+ microservices on Kubernetes (EKS); wrote Helm charts and cut deployment time from 40 to 9 minutes.
+- Built CI/CD in Jenkins and GitHub Actions with automated rollback.
+- Provisioned VPCs, RDS and IAM on AWS using Terraform modules.
+- Set up Prometheus and Grafana dashboards and on-call alerting; MTTR down by 35%.
+DevOps Engineer, Cloudnest Technologies (2019 - 2021)
+- Containerised legacy Java apps with Docker; automated server patching with Bash and Python scripts on CentOS/Ubuntu.
+
+Skills: Linux, Bash, Python, Docker, Kubernetes, AWS, Terraform, Jenkins, GitHub Actions, Prometheus, Grafana
+Education: B.E. Computer Science, VTU, 2019

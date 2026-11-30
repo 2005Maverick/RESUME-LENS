@@ -1,0 +1,11 @@
+Rohan Deshpande
+Hyderabad | rohan.deshpande@examplemail.in
+
+Research Associate, Language Technologies Lab, a university institute (2022 - present)
+
+My work is in computational linguistics for low-resource Indian languages. I study how to mark up spans of running text that refer to people, places and organisations, using sequence labelling over contextual vector representations of words and sub-words. I have trained transformer-based encoders on Marathi and Telugu corpora, and compared them with older distributional word vectors.
+
+I also built a pipeline that sorts short messages into topical buckets, evaluated with macro-averaged F1 and annotator agreement. Code is written in Python with PyTorch and the Hugging Face ecosystem; data wrangling with pandas; experiments tracked on a shared Linux server.
+
+Publication: workshop paper on span tagging for Marathi news, 2023.
+M.Tech Computational Linguistics, IIIT Hyderabad

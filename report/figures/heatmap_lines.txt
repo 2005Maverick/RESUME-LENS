@@ -1,0 +1,7 @@
+L1: Kochi, Kerala
+L2: diya.menon@examplemail.in
+L3: I work as a backend developer at a small insurance startup, Lotus Assure, and have been there for one year. Before that I was an intern at the same company for six months.
+L4: Day to day I write FastAPI services in Python that handle policy quotes and claim status. Data lives in PostgreSQL and I have learned to read EXPLAIN output and fix slow joins. Everything runs in Docker on Ubuntu servers, and the team uses Git with mandatory code reviews on every change.
+L5: I also helped move our deployments to a simple CI pipeline in GitLab and have started learning Kubernetes on the side.
+L6: Tools: Python, FastAPI, Django (basic), SQL, PostgreSQL, Docker, Linux, Git
+L7: B.Tech IT, CUSAT, 2023

@@ -1,0 +1,14 @@
+Sneha Kulkarni
+Nagpur | sneha.kulkarni@examplemail.in | github.com/sneha-builds
+
+Status: Fresher (B.Tech 2025, Computer Science, VNIT Nagpur)
+
+Projects (all on GitHub)
+- hindi-sentiment: fine-tuned a BERT model on Hindi movie reviews with Hugging Face; served via FastAPI in Docker. 140 stars.
+- news-ner-india: named entity recognition for Indian news headlines using spaCy and PyTorch; includes evaluation notebook.
+- sales-forecast-dash: pandas and scikit-learn pipeline with a Streamlit dashboard, SQL backed by SQLite.
+- Regular open source contributor: 6 merged pull requests to a text-processing library.
+
+Skills: Python, SQL, scikit-learn, pandas, PyTorch, Git, Linux, Docker
+Certification: Deep Learning Specialization (online)
+Hackathon: Smart India Hackathon 2024 finalist

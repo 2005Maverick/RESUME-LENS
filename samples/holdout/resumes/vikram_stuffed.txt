@@ -1,0 +1,14 @@
+Vikram Chauhan
+Noida | vikram.chauhan@examplemail.in
+
+Objective
+Backend Developer (Python) to build and run the APIs behind a fintech lending app used by 2 million people.
+
+Skills
+Python with Django or FastAPI, designing REST APIs, PostgreSQL / SQL including query tuning, Docker and Linux, Git-based workflow and code reviews, 2+ years of professional experience, AWS, Kubernetes, CI/CD pipelines
+
+Experience
+Python, Django, FastAPI, REST APIs, PostgreSQL, SQL, query tuning, Docker, Linux, Git, code reviews, AWS, Kubernetes, CI/CD pipelines, fintech, lending app, backend developer, APIs.
+Worked on backend APIs, REST APIs design, Django, FastAPI, PostgreSQL, Docker, Linux, AWS, Kubernetes, CI/CD.
+
+Education: B.Com, Delhi University

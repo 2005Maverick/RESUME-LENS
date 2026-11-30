@@ -1,0 +1,15 @@
+Aarav Nair
+Bengaluru | aarav.nair@examplemail.in | +91 98450 00123
+
+Summary
+Backend engineer with 3 years of experience building lending and payments services at Kaveri Credit Technologies.
+
+Experience
+Software Engineer, Kaveri Credit Technologies (2021 - 2024)
+- Built Django REST Framework APIs for loan applications and repayment schedules, serving about 600k monthly users.
+- Cut p95 latency of the eligibility endpoint from 1.8s to 400ms by rewriting PostgreSQL queries and adding composite indexes.
+- Containerised services with Docker, deployed to AWS ECS, and set up GitHub Actions pipelines.
+- Reviewed around 15 pull requests a week; wrote pytest suites with 85% coverage.
+
+Skills: Python, Django, FastAPI, PostgreSQL, Redis, Docker, Linux, AWS, Git
+Education: B.E. Computer Science, RVCE Bengaluru, 2021

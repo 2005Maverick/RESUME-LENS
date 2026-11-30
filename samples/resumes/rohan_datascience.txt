@@ -1,0 +1,12 @@
+ROHAN VERMA - Data Analyst
+
+1 year of experience in data analysis and machine learning.
+
+Skills: Python, pandas, NumPy, scikit-learn, SQL (MySQL), Power BI, Excel, statistics, TensorFlow (basic)
+
+Experience:
+- Data Analyst, RetailCo: built sales forecasting models and Power BI dashboards; exploratory data analysis on 2M rows.
+
+Projects:
+- Customer churn prediction (random forest, 87% accuracy).
+- Sentiment analysis of tweets using NLP basics.

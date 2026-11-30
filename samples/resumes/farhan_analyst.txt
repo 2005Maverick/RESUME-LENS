@@ -1,0 +1,8 @@
+Farhan Sheikh
+Hyderabad
+
+I have worked for about four years in the insights team of a quick-commerce start-up, Bazaarwala. Most days I pull order and delivery data out of our warehouse with SQL, tidy it up in pandas and Excel, and turn it into Tableau dashboards that the city operations heads open every morning.
+
+Last year I tested whether free-delivery thresholds changed basket size, using a t-test and a simple regression, and presented the result to the non-technical founders. They changed the threshold in two cities. I also built a small demand forecast for dark stores using Prophet.
+
+I am comfortable explaining numbers to people who do not like numbers. B.Sc. Statistics, Osmania University, 2020.

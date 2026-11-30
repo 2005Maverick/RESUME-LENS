@@ -1,0 +1,16 @@
+REKHA IYER
+Mumbai | rekha.iyer@example.in
+
+PROFESSIONAL EXPERIENCE
+Business Analyst, Marigold Retail Pvt Ltd (since 2021)
+- Build weekly sales and inventory dashboards in Power BI used by 25 store managers.
+- Write complex SQL (joins, window functions, CTEs) on SQL Server to prepare reporting tables.
+- Clean and analyse data in Excel and Python (pandas); ran an A/B test on discount offers using hypothesis testing.
+- Built a simple demand forecast using regression that reduced stock-outs by 12%.
+- Present findings to non-technical category heads.
+
+SKILLS
+SQL, Power BI, Excel, Python, pandas, statistics, DAX
+
+EDUCATION
+B.Com (Hons), Mumbai University; Google Data Analytics certificate

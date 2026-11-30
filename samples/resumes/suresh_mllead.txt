@@ -1,0 +1,13 @@
+Suresh Iyer
+Chennai | 11 years in software, 8 in machine learning
+
+Principal ML Engineer, Kaveri Payments (2019 - present)
+- Lead a team of 9; own the fraud and search-ranking platform.
+- Designed the company's NLP stack: BERT fine-tuning, entity extraction, embedding retrieval at 50M documents.
+- Set architecture and hiring standards; mentored 14 engineers.
+
+Staff Engineer, Madurai Systems (2014 - 2019)
+- Built recommender systems with Python, Spark, TensorFlow, PyTorch.
+
+Skills: Python, SQL, scikit-learn, PyTorch, TensorFlow, Hugging Face, AWS, Docker, FastAPI, Linux, Git
+M.Tech, IIT Madras, 2014

@@ -1,0 +1,15 @@
+DevOps Engineer
+
+Keep a payments platform fast and online: infrastructure, deployments and monitoring.
+
+Requirements:
+- Linux administration and shell scripting
+- Docker and Kubernetes in production
+- AWS or GCP
+- CI/CD with Jenkins or GitHub Actions
+- Scripting in Python or Go
+- 3+ years of experience
+
+Nice to have:
+- Terraform
+- Monitoring with Prometheus / Grafana

@@ -1,0 +1,9 @@
+Tarun Malhotra - Full Stack Developer
+Gurugram
+
+I have been building web applications for four years. At Shopverse Retail Tech I own the seller dashboard end to end: React and TypeScript on the front, Node.js with Express on the back, data in MongoDB and MySQL. I have designed more than 30 REST endpoints, written Jest tests and reviewed pull requests for a team of six.
+
+Before this I worked at a small agency in Jaipur building sites with HTML, CSS and JavaScript, and moved the team from FTP uploads to Git and a basic GitHub Actions pipeline. I have deployed apps to AWS EC2 and S3 and containerised two services with Docker.
+
+Tools: React, Redux, Node.js, Express, TypeScript, MongoDB, MySQL, Git, Docker, AWS
+Education: BCA, Jaipur National University
