@@ -11,7 +11,7 @@ SUBTITLE = "Explainable Resume–Job Matching with Evidence-Weighted Skill Extra
 
 
 TEAM = [("Pranav Singh Puri", "500122453"), ("Aniruddh Vijayvargia", "500125613")]
-GUIDE = "Sushil Ghildiyal"
+GUIDE = "Mr. Sushil Ghildiyal"
 SCHOOL = "School of Computer Science"
 UNIVERSITY = "University of Petroleum and Energy Studies"
 REPO_URL = "https://github.com/2005Maverick/RESUME-LENS"
@@ -74,7 +74,6 @@ def cover(doc):
     para(doc, "UNDER THE GUIDANCE OF", align="center", size=9.5, bold=True, color=MUTED, indent=False, after=2)
     para(doc, GUIDE, align="center", size=14, bold=True, color=ACCENT, indent=False, after=0)
     para(doc, f"{SCHOOL}, UPES", align="center", size=10.5, color=MUTED, indent=False, after=26)
-    para(doc, "November 2026", align="center", size=11.5, bold=True, indent=False, after=2)
     para(doc, f"Source code: {REPO_URL}", align="center", size=9.5, color=MUTED, indent=False, after=0)
 
 

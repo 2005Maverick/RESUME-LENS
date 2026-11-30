@@ -1,7 +1,7 @@
 # ResumeLens — Explainable NLP Resume ↔ Job Matching
 
 B.Tech final-year NLP project, School of Computer Science, UPES Dehradun.
-**Team:** Pranav Singh Puri, Aniruddh Vijayvargia · **Guide:** Sushil Ghildiyal ·
+**Team:** Pranav Singh Puri, Aniruddh Vijayvargia · **Guide:** Mr. Sushil Ghildiyal ·
 **Code:** <https://github.com/2005Maverick/RESUME-LENS>
  Paste a job ad, add resumes (TXT/PDF). ResumeLens ranks
 the candidates and **splits every score into the evidence behind it**: which required skills
